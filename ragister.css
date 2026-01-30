@@ -1,0 +1,51 @@
+ body{
+            background-color: rgb(243, 232, 218);
+            background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDoEJaNx_j_FAYSYG7WAruGoOtwkrRTsaW0Q7ZdGpUyH7N6NC5wFMOmIftMjf_-asY2Cg&usqp=CAU);
+            background-size: cover;
+        }
+        .form{
+            background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDoEJaNx_j_FAYSYG7WAruGoOtwkrRTsaW0Q7ZdGpUyH7N6NC5wFMOmIftMjf_-asY2Cg&usqp=CAU); 
+            width: 350px;
+            height: 700px;
+            margin-left: 500px;
+        }
+        h1{
+            color: rgb(73, 3, 42);
+            text-align: center;
+            
+        }
+        .label{
+             margin-left: 10px;
+        }
+
+        .input{
+            width: 300px;
+            height: 30px;
+            margin-left: 10px;
+            border-radius: 10px;
+            transition: 1.2s;
+        }
+        .input:hover{
+            transform: scale(1.1);
+            background-color: bisque;
+        }
+        .select{
+             width: 300px;
+             height: 30px;
+            margin-left: 10px;
+            border-radius: 10px;
+        }
+        .button{
+             width: 300px;
+             height: 30px; 
+            border-radius: 10px; 
+            background-color:rgb(217, 109, 109);
+            color: azure;
+             text-align: center;
+            transition: 1.2s;
+            font-size: larger;
+            margin: 20px;
+        }
+        .button:hover{
+            transform: scale(1.1);
+        }
